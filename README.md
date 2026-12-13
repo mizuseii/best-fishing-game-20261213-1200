@@ -4,6 +4,12 @@
 ![make.fun entry](https://img.shields.io/badge/make.fun-fishing%20game-blue)
 ![javascript](https://img.shields.io/badge/javascript-ES%20modules-yellow)
 
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/mizuseii/best-fishing-game-20261213-1200/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/mizuseii/best-fishing-game-20261213-1200/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+
+Entered in the [make.fun best fishing game bounty](https://make.fun/bounty/best-fishing-game-20261213-1200).
+
 A complete fishing game that plays offline in a desktop browser from its
 own static files. Aim, cast, and **read the bobber** — nibbles lie, real
 bites drag it under. Fight the fish on a tension line that snaps if you
