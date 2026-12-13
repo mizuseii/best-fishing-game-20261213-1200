@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — 5 spots, 24 species, 6 rods, 5 baits, 4 dayparts</title>
+<meta name="description" content="Lantern Tide: a complete fishing game in the browser. Aim, cast, read the bite, fight on tension, fill the catch log, sell the creel, unlock deeper water.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">🏮 LANTERN TIDE</div>
+    <div class="top-stat" id="top-day">Day 1</div>
+    <div class="top-stat" id="top-clock">🌅 05:40 · Dawn</div>
+    <div class="top-stat gold" id="top-coins">🪙 60</div>
+    <div class="top-stat" id="top-caught">🐟 0 caught</div>
+    <div class="top-stat gold" id="top-earnings">Day worth 0 coins</div>
+    <div class="top-stat order" id="top-order"></div>
+    <div class="top-spacer"></div>
+    <button class="icon-btn" data-action="pass-hour" title="Wait one hour — dusk bites best">⏩ +1h</button>
+    <button class="icon-btn" id="btn-mute" data-action="toggle-mute" title="Mute (M)">🔊</button>
+  </header>
+
+  <main class="layout">
+    <section class="stage">
+      <canvas id="game-canvas" width="928" height="628"></canvas>
+      <div id="overlay" class="overlay"></div>
+      <div id="catch-card" class="catch-card"></div>
+      <div id="hint-line" class="hint-line">Welcome to Lantern Tide.</div>
+    </section>
+
+    <aside class="rail">
+      <div id="rail-spot" class="rail-spot"></div>
+
+      <div class="rail-title">🧺 Catch Log — today</div>
+      <div id="rail-log" class="rail-log"></div>
+      <div id="rail-total" class="rail-total"></div>
+      <div id="rail-order" class="rail-order"></div>
+
+      <div class="rail-title">🎒 Gear</div>
+      <div id="rail-gear" class="rail-gear"></div>
+
+      <div class="rail-buttons">
+        <button class="rail-btn primary" data-action="open-shop">🛒 Shop<span>B · sell &amp; buy</span></button>
+        <button class="rail-btn" data-action="open-log">📖 Species Log<span>L · 24 to find</span></button>
+        <button class="rail-btn" data-action="open-spots">🗺️ Spots<span>G · 5 waters</span></button>
+        <button class="rail-btn" data-action="open-help">❓ How to Play<span>H · controls</span></button>
+      </div>
+    </aside>
+  </main>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
